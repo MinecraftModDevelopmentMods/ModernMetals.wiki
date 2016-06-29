@@ -1,0 +1,1 @@
+[Project on Curseforge](http://minecraft.curseforge.com/projects/modern-metals)
